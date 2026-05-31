@@ -1,0 +1,12 @@
+{
+  "name": "supernova-bot",
+  "version": "1.0.0",
+  "description": "Bot SuperNova - Vendedor Autônomo de Produtos Digitais via Telegram",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
